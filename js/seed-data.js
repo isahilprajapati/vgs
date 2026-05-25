@@ -1,0 +1,81 @@
+/** Default products for one-time Firestore seed (admin panel). */
+export const SEED_PRODUCTS = [
+  {
+    code: 'VG101',
+    name: 'Magnetic Wireless Power Bank',
+    price: '₹1,299',
+    description: '10,000mAh slim power bank with magnetic mount.',
+    category: 'smart-gadgets',
+    featured: true,
+    trending: true,
+    keywords: ['power bank', 'charger', 'wireless', 'magnetic', 'battery', 'portable'],
+    image:
+      'https://images.unsplash.com/photo-1609599007897-4d8348c4d238?w=400&h=400&fit=crop&crop=center&auto=format&q=80',
+    whatsappNote: '',
+  },
+  {
+    code: 'VG102',
+    name: 'Smart LED Clock',
+    price: '₹999',
+    description: 'RGB alarm clock with temp display and USB port.',
+    category: 'smart-lighting',
+    featured: true,
+    trending: true,
+    keywords: ['clock', 'led', 'alarm', 'desk', 'rgb', 'smart home'],
+    image:
+      'https://images.unsplash.com/photo-1563861826100-9cb518190475?w=400&h=400&fit=crop&crop=center&auto=format&q=80',
+    whatsappNote: '',
+  },
+  {
+    code: 'VG103',
+    name: 'Mini Retro Game Console',
+    price: '₹1,499',
+    description: 'Pocket handheld with 500+ classic 8-bit games.',
+    category: 'gaming',
+    featured: true,
+    trending: false,
+    keywords: ['game', 'console', 'retro', 'gaming', 'handheld', 'arcade'],
+    image:
+      'https://images.unsplash.com/photo-1486401899863-0d435851a5ad?w=400&h=400&fit=crop&crop=center&auto=format&q=80',
+    whatsappNote: '',
+  },
+  {
+    code: 'VG104',
+    name: 'RGB Bluetooth Speaker',
+    price: '₹1,799',
+    description: 'Portable waterproof speaker with LED light ring.',
+    category: 'audio-devices',
+    featured: true,
+    trending: true,
+    keywords: ['speaker', 'bluetooth', 'audio', 'music', 'rgb', 'waterproof'],
+    image:
+      'https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop&crop=center&auto=format&q=80',
+    whatsappNote: '',
+  },
+  {
+    code: 'VG105',
+    name: '360° Phone Car Mount',
+    price: '₹649',
+    description: 'Strong suction dash mount with magnetic grip.',
+    category: 'mobile-accessories',
+    featured: false,
+    trending: true,
+    keywords: ['car', 'mount', 'phone holder', 'dashboard', 'magnetic', 'gps'],
+    image:
+      'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=400&fit=crop&crop=center&auto=format&q=80',
+    whatsappNote: '',
+  },
+  {
+    code: 'VG106',
+    name: 'USB-C GaN Fast Charger 65W',
+    price: '₹2,199',
+    description: 'Compact dual-port charger for phone and laptop.',
+    category: 'tech-essentials',
+    featured: false,
+    trending: true,
+    keywords: ['charger', 'usb-c', 'gan', 'fast charging', 'laptop', 'adapter'],
+    image:
+      'https://images.unsplash.com/photo-1583863788433-e3a45b05a8f0?w=400&h=400&fit=crop&crop=center&auto=format&q=80',
+    whatsappNote: '',
+  },
+];

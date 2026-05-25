@@ -1,0 +1,8 @@
+{
+  "name": "viral-gadget-store",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/generate-config.mjs",
+    "dev": "npx serve ."
+  }
+}
